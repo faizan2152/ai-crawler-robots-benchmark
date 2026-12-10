@@ -1,0 +1,6590 @@
+{
+  "meta": {
+    "title": "NitroSERP 100-Domain AI Search Crawler & llms.txt Adoption Benchmark (December 2026)",
+    "auditedDate": "2026-12-10",
+    "author": "Faizan Ali",
+    "publisher": "NitroSERP",
+    "studyUrl": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
+    "toolUrl": "https://www.nitroserp.com/tools/chatgpt-visibility-checker",
+    "license": "CC-BY-4.0 (attribution with link to studyUrl appreciated)"
+  },
+  "summary": {
+    "totalDomains": 100,
+    "robotsReachable": 90,
+    "robots404ImplicitAllow": 3,
+    "robotsWafBlockedOrUnreachable": 7,
+    "llmsTxtValidCount": 50,
+    "llmsTxtValidPct": 50,
+    "llmsFullTxtValidCount": 18,
+    "medianLlmsTxtBytes": 15724,
+    "botBreakdown": {
+      "GPTBot": {
+        "explicitBlocked": 15,
+        "blockedViaWildcard": 2,
+        "totalBlocked": 17,
+        "blockedPctOfReachableRobots": 18.9,
+        "blockedPctOfRfcEvaluable": 18.3,
+        "explicitAllowed": 5,
+        "explicitMentioned": 27
+      },
+      "OAI-SearchBot": {
+        "explicitBlocked": 7,
+        "blockedViaWildcard": 1,
+        "totalBlocked": 8,
+        "blockedPctOfReachableRobots": 8.9,
+        "blockedPctOfRfcEvaluable": 8.6,
+        "explicitAllowed": 4,
+        "explicitMentioned": 19
+      },
+      "ChatGPT-User": {
+        "explicitBlocked": 9,
+        "blockedViaWildcard": 1,
+        "totalBlocked": 10,
+        "blockedPctOfReachableRobots": 11.1,
+        "blockedPctOfRfcEvaluable": 10.8,
+        "explicitAllowed": 4,
+        "explicitMentioned": 21
+      },
+      "ClaudeBot": {
+        "explicitBlocked": 20,
+        "blockedViaWildcard": 3,
+        "totalBlocked": 23,
+        "blockedPctOfReachableRobots": 25.6,
+        "blockedPctOfRfcEvaluable": 24.7,
+        "explicitAllowed": 3,
+        "explicitMentioned": 28
+      },
+      "anthropic-ai": {
+        "explicitBlocked": 14,
+        "blockedViaWildcard": 4,
+        "totalBlocked": 18,
+        "blockedPctOfReachableRobots": 20,
+        "blockedPctOfRfcEvaluable": 19.4,
+        "explicitAllowed": 3,
+        "explicitMentioned": 18
+      },
+      "PerplexityBot": {
+        "explicitBlocked": 14,
+        "blockedViaWildcard": 3,
+        "totalBlocked": 17,
+        "blockedPctOfReachableRobots": 18.9,
+        "blockedPctOfRfcEvaluable": 18.3,
+        "explicitAllowed": 6,
+        "explicitMentioned": 25
+      },
+      "Google-Extended": {
+        "explicitBlocked": 13,
+        "blockedViaWildcard": 3,
+        "totalBlocked": 16,
+        "blockedPctOfReachableRobots": 17.8,
+        "blockedPctOfRfcEvaluable": 17.2,
+        "explicitAllowed": 4,
+        "explicitMentioned": 21
+      },
+      "CCBot": {
+        "explicitBlocked": 18,
+        "blockedViaWildcard": 4,
+        "totalBlocked": 22,
+        "blockedPctOfReachableRobots": 24.4,
+        "blockedPctOfRfcEvaluable": 23.7,
+        "explicitAllowed": 3,
+        "explicitMentioned": 23
+      },
+      "Bytespider": {
+        "explicitBlocked": 21,
+        "blockedViaWildcard": 4,
+        "totalBlocked": 25,
+        "blockedPctOfReachableRobots": 27.8,
+        "blockedPctOfRfcEvaluable": 26.9,
+        "explicitAllowed": 2,
+        "explicitMentioned": 25
+      },
+      "Applebot-Extended": {
+        "explicitBlocked": 18,
+        "blockedViaWildcard": 3,
+        "totalBlocked": 21,
+        "blockedPctOfReachableRobots": 23.3,
+        "blockedPctOfRfcEvaluable": 22.6,
+        "explicitAllowed": 2,
+        "explicitMentioned": 22
+      },
+      "Amazonbot": {
+        "explicitBlocked": 12,
+        "blockedViaWildcard": 4,
+        "totalBlocked": 16,
+        "blockedPctOfReachableRobots": 17.8,
+        "blockedPctOfRfcEvaluable": 17.2,
+        "explicitAllowed": 2,
+        "explicitMentioned": 18
+      },
+      "meta-externalagent": {
+        "explicitBlocked": 16,
+        "blockedViaWildcard": 4,
+        "totalBlocked": 20,
+        "blockedPctOfReachableRobots": 22.2,
+        "blockedPctOfRfcEvaluable": 21.5,
+        "explicitAllowed": 1,
+        "explicitMentioned": 20
+      }
+    },
+    "categoryBreakdown": {
+      "AI & LLM Platforms": {
+        "total": 15,
+        "robotsReachable": 14,
+        "llmsTxtCount": 5,
+        "llmsTxtPct": 33.3,
+        "llmsFullTxtCount": 0,
+        "gptBotBlocked": 0,
+        "oaiSearchBotBlocked": 0,
+        "claudeBotBlocked": 0,
+        "perplexityBlocked": 0
+      },
+      "Developer & Cloud": {
+        "total": 25,
+        "robotsReachable": 22,
+        "llmsTxtCount": 22,
+        "llmsTxtPct": 88,
+        "llmsFullTxtCount": 14,
+        "gptBotBlocked": 0,
+        "oaiSearchBotBlocked": 0,
+        "claudeBotBlocked": 0,
+        "perplexityBlocked": 0
+      },
+      "B2B SaaS & Productivity": {
+        "total": 20,
+        "robotsReachable": 18,
+        "llmsTxtCount": 13,
+        "llmsTxtPct": 65,
+        "llmsFullTxtCount": 3,
+        "gptBotBlocked": 2,
+        "oaiSearchBotBlocked": 0,
+        "claudeBotBlocked": 2,
+        "perplexityBlocked": 0
+      },
+      "SEO & Marketing": {
+        "total": 15,
+        "robotsReachable": 13,
+        "llmsTxtCount": 8,
+        "llmsTxtPct": 53.3,
+        "llmsFullTxtCount": 1,
+        "gptBotBlocked": 1,
+        "oaiSearchBotBlocked": 0,
+        "claudeBotBlocked": 1,
+        "perplexityBlocked": 0
+      },
+      "News & Reference": {
+        "total": 25,
+        "robotsReachable": 23,
+        "llmsTxtCount": 2,
+        "llmsTxtPct": 8,
+        "llmsFullTxtCount": 0,
+        "gptBotBlocked": 14,
+        "oaiSearchBotBlocked": 8,
+        "claudeBotBlocked": 20,
+        "perplexityBlocked": 17
+      }
+    }
+  },
+  "domains": [
+    {
+      "domain": "openai.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 98,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "anthropic.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 71,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "perplexity.ai",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 532,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "huggingface.co",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 68,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "mistral.ai",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 70,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 11664,
+      "llmsTxtLinks": 76,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "cohere.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 352,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 4805,
+      "llmsTxtLinks": 61,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "deepseek.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 70,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "x.ai",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 259,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "cursor.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1133,
+      "llmsTxt": false,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "cross_domain_redirect_to_docs.grok.com",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "replicate.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 120,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 3408,
+      "llmsTxtLinks": 2,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "together.ai",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 381,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 13148,
+      "llmsTxtLinks": 96,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "groq.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 90,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "elevenlabs.io",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 4866,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 14501,
+      "llmsTxtLinks": 76,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "midjourney.com",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 403,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "waf_or_network_unreachable"
+    },
+    {
+      "domain": "stability.ai",
+      "category": "AI & LLM Platforms",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1503,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "partial",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "partial",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "partial",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "vercel.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 766,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 15120,
+      "llmsTxtLinks": 114,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "nextjs.org",
+      "category": "Developer & Cloud",
+      "robotsStatus": 404,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 15724,
+      "llmsTxtLinks": 69,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "rfc9309_404_implicit_allow"
+    },
+    {
+      "domain": "cloudflare.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1099,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 17173,
+      "llmsTxtLinks": 90,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "supabase.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 121,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 67321,
+      "llmsTxtLinks": 706,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "stripe.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 643,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 69815,
+      "llmsTxtLinks": 307,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "github.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 30190,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 28658,
+      "llmsTxtLinks": 120,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "gitlab.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 3230,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "netlify.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 937,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 2889,
+      "llmsTxtLinks": 27,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "render.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 921,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 33200,
+      "llmsTxtLinks": 301,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "partial",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "partial",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "railway.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 568,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 7257,
+      "llmsTxtLinks": 47,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "fly.io",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 191,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 7666,
+      "llmsTxtLinks": 55,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "neon.tech",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 300,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 31714,
+      "llmsTxtLinks": 204,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "planetscale.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 124,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 29632,
+      "llmsTxtLinks": 185,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "upstash.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 366,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 8913,
+      "llmsTxtLinks": 58,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "prisma.io",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 368,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 45013,
+      "llmsTxtLinks": 250,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "tailwindcss.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 404,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "rfc9309_404_implicit_allow"
+    },
+    {
+      "domain": "astro.build",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 120,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "svelte.dev",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 24,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 1676,
+      "llmsTxtLinks": 7,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "react.dev",
+      "category": "Developer & Cloud",
+      "robotsStatus": 404,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 14651,
+      "llmsTxtLinks": 181,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "rfc9309_404_implicit_allow"
+    },
+    {
+      "domain": "nuxt.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1134,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 71020,
+      "llmsTxtLinks": 448,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "allowed",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "sentry.io",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 140,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 10354,
+      "llmsTxtLinks": 90,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "datadoghq.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 525,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 606887,
+      "llmsTxtLinks": 837,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "postman.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1589,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 21327,
+      "llmsTxtLinks": 95,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "resend.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 143,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 16599,
+      "llmsTxtLinks": 74,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "clerk.com",
+      "category": "Developer & Cloud",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 669,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 7461,
+      "llmsTxtLinks": 60,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "linear.app",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 107,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 18250,
+      "llmsTxtLinks": 189,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "notion.so",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1136,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 6780,
+      "llmsTxtLinks": 48,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "figma.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 200000,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "slack.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 528,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 40672,
+      "llmsTxtLinks": 165,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "atlassian.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 405,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 405,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_405",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "waf_or_network_unreachable"
+    },
+    {
+      "domain": "hubspot.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 12606,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 35564,
+      "llmsTxtLinks": 232,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "salesforce.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 14256,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 1021210,
+      "llmsTxtLinks": 757,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "shopify.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 62,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 12642,
+      "llmsTxtLinks": 75,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "webflow.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 0,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 0,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_0",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "waf_or_network_unreachable"
+    },
+    {
+      "domain": "framer.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 29,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 9831,
+      "llmsTxtLinks": 61,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "airtable.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 506,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "zapier.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1977,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 16542,
+      "llmsTxtLinks": 106,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "partial",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "miro.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1681,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "canva.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 6551,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "dropbox.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 816,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 280299,
+      "llmsTxtLinks": 785,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "zoom.us",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 2005,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "intercom.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 325,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 21436,
+      "llmsTxtLinks": 222,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "zendesk.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1028,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 739460,
+      "llmsTxtLinks": 782,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "posthog.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 54,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 32830,
+      "llmsTxtLinks": 277,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "mixpanel.com",
+      "category": "B2B SaaS & Productivity",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 356,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 1880,
+      "llmsTxtLinks": 13,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "ahrefs.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 862,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "semrush.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 3599,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 14952,
+      "llmsTxtLinks": 42,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "moz.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1207,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "yoast.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 927,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 7682,
+      "llmsTxtLinks": 65,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "screamingfrog.co.uk",
+      "category": "SEO & Marketing",
+      "robotsStatus": 403,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "waf_or_network_unreachable"
+    },
+    {
+      "domain": "searchengineland.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 403,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "waf_or_network_unreachable"
+    },
+    {
+      "domain": "searchenginejournal.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 2109,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 11185,
+      "llmsTxtLinks": 81,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "backlinko.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 418,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "mailchimp.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 101,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 526839,
+      "llmsTxtLinks": 386,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "klaviyo.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 3530,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 21331,
+      "llmsTxtLinks": 101,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "partial",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "wordpress.org",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 976,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 5765,
+      "llmsTxtLinks": 36,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "ghost.org",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 224,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "substack.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 585,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 19896,
+      "llmsTxtLinks": 78,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": true,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "medium.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 884,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "hashnode.com",
+      "category": "SEO & Marketing",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 383,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 2007,
+      "llmsTxtLinks": 16,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "nytimes.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 8855,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "bbc.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 6302,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "theguardian.com",
+      "category": "News & Reference",
+      "robotsStatus": 403,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "waf_or_network_unreachable"
+    },
+    {
+      "domain": "reuters.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 5190,
+      "llmsTxt": false,
+      "llmsTxtStatus": 401,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_401",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "bloomberg.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 8033,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "wsj.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 4320,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "forbes.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 33649,
+      "llmsTxt": false,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "html_soft_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "techcrunch.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 608,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "theverge.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 5650,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "allowed",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "wired.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 2419,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "arstechnica.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1912,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "cnn.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 3704,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "washingtonpost.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 5804,
+      "llmsTxt": false,
+      "llmsTxtStatus": 0,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_0",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "economist.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 3259,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "ft.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1597,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "wikipedia.org",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 28272,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "reddit.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 538,
+      "llmsTxt": false,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "html_soft_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "stackoverflow.com",
+      "category": "News & Reference",
+      "robotsStatus": 418,
+      "robotsValid": false,
+      "robotsBytes": 0,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "robots_unreachable",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "robots_unreachable",
+          "explicit": false
+        }
+      },
+      "robotsNote": "waf_or_network_unreachable"
+    },
+    {
+      "domain": "dev.to",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 503,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 2835,
+      "llmsTxtLinks": 7,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "producthunt.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 1503,
+      "llmsTxt": true,
+      "llmsTxtStatus": 200,
+      "llmsTxtBytes": 8877,
+      "llmsTxtLinks": 46,
+      "llmsTxtReason": "valid",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "OAI-SearchBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ChatGPT-User": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "ClaudeBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "default_allowed",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "quora.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 22774,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "partial",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "yelp.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 13295,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Applebot-Extended": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "blocked_via_wildcard",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "tripadvisor.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 22488,
+      "llmsTxt": false,
+      "llmsTxtStatus": 403,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_403",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "amazon.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 7947,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "Amazonbot": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    },
+    {
+      "domain": "ebay.com",
+      "category": "News & Reference",
+      "robotsStatus": 200,
+      "robotsValid": true,
+      "robotsBytes": 24164,
+      "llmsTxt": false,
+      "llmsTxtStatus": 404,
+      "llmsTxtBytes": 0,
+      "llmsTxtLinks": 0,
+      "llmsTxtReason": "http_404",
+      "llmsFullTxt": false,
+      "bots": {
+        "GPTBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "OAI-SearchBot": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ChatGPT-User": {
+          "status": "partial",
+          "explicit": true
+        },
+        "ClaudeBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "anthropic-ai": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "PerplexityBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Google-Extended": {
+          "status": "default_allowed",
+          "explicit": false
+        },
+        "CCBot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Bytespider": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Applebot-Extended": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "Amazonbot": {
+          "status": "blocked",
+          "explicit": true
+        },
+        "meta-externalagent": {
+          "status": "blocked",
+          "explicit": true
+        }
+      },
+      "robotsNote": "ok"
+    }
+  ]
+}

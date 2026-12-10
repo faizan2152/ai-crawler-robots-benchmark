@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faizan2152.github.io/ai-crawler-robots-benchmark/sitemap.xml

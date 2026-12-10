@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Crawler Blocking &amp; llms.txt Adoption: 100-Domain Benchmark (Dec 2026)</title>
+  <meta name="description" content="Interactive open-source dataset auditing 100 top Tech, AI, SaaS, SEO, and News domains for /robots.txt AI crawler policies (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot) and /llms.txt adoption." />
+  <link rel="canonical" href="https://faizan2152.github.io/ai-crawler-robots-benchmark/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "AI Crawler Blocking & llms.txt Adoption Benchmark (100 Top Domains, December 2026)",
+    "description": "Live December 10, 2026 audit of /robots.txt AI crawler rules across 12 bots and root /llms.txt adoption across 100 major Tech, AI, SaaS, SEO, and News websites.",
+    "url": "https://faizan2152.github.io/ai-crawler-robots-benchmark/",
+    "sameAs": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
+    "datePublished": "2026-12-10",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": {
+      "@type": "Person",
+      "name": "Faizan Ali",
+      "url": "https://www.nitroserp.com/about#founder"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NitroSERP",
+      "url": "https://www.nitroserp.com"
+    },
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://www.nitroserp.com/data/ai-crawler-study-2026-12.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://www.nitroserp.com/data/ai-crawler-study-2026-12.json"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0e0e0a; --card:#171610; --border:#2b281c; --text:#faf6ee; --muted:#b7b0a0; --gold:#e2b44a; --green:#22c55e; --red:#ef4444; --amber:#f59e0b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1120px; margin:0 auto; padding:36px 20px 64px; }
+    a { color:var(--gold); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    h1 { font-size:clamp(1.7rem,3vw,2.45rem); line-height:1.18; margin:0 0 12px; }
+    .lead { color:var(--muted); max-width:78ch; font-size:1.02rem; margin:0 0 24px; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:28px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:8px; font-weight:600; font-size:0.9rem; border:1px solid var(--border); background:var(--card); color:var(--text); }
+    .btn-primary { background:var(--gold); color:#0e0e0a; border-color:var(--gold); }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-bottom:28px; }
+    .stat { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+    .stat-num { font-size:1.85rem; font-weight:800; color:var(--gold); }
+    .stat-lbl { font-size:0.84rem; color:var(--muted); margin-top:4px; }
+    .controls { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 14px; }
+    input, select { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:9px 12px; font-size:0.9rem; }
+    input { flex:1 1 240px; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:12px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; font-size:0.85rem; text-align:left; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--border); white-space:nowrap; }
+    th { background:#1e1c14; color:var(--muted); font-size:0.76rem; text-transform:uppercase; letter-spacing:0.05em; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:0.75rem; font-weight:600; }
+    .ok { background:rgba(34,197,94,.14); color:#4ade80; }
+    .blk { background:rgba(239,68,68,.16); color:#f87171; }
+    .part { background:rgba(245,158,11,.16); color:#fbbf24; }
+    .dim { background:rgba(183,176,160,.12); color:var(--muted); }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:0.86rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold);margin:0 0 8px;">Open Empirical Benchmark · Audited December 10, 2026</p>
+    <h1>AI Crawler Blocking &amp; <code>/llms.txt</code> Adoption Across 100 Top Domains</h1>
+    <p class="lead">
+      Reproducible live audit of <code>/robots.txt</code> rules across 12 AI crawlers and verified root <code>/llms.txt</code> adoption across 100 major Tech, AI, SaaS, SEO, and News domains.
+      Read the complete editorial analysis on <a href="https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026">NitroSERP's December 2026 AI Crawler Study</a>.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://www.nitroserp.com/tools/chatgpt-visibility-checker">Audit Your Own Domain Free &rarr;</a>
+      <a class="btn" href="https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026">Read Full Study &amp; Analysis</a>
+      <a class="btn" href="ai-crawler-study-2026-12.csv" download>Download CSV (100 rows)</a>
+      <a class="btn" href="ai-crawler-study-2026-12.json" download>Download JSON</a>
+      <a class="btn" href="https://github.com/faizan2152/ai-crawler-robots-benchmark">Source &amp; Audit Script</a>
+    </div>
+
+    <section class="stats" aria-label="Headline benchmark metrics">
+      <div class="stat"><div class="stat-num">50.0%</div><div class="stat-lbl">Verified root <code>/llms.txt</code> adoption (50/100; 88% in Dev &amp; Cloud)</div></div>
+      <div class="stat"><div class="stat-num">25.6%</div><div class="stat-lbl">Block <code>ClaudeBot</code> (23/90 reachable) — higher than <code>GPTBot</code> (18.9%)</div></div>
+      <div class="stat"><div class="stat-num">8.9%</div><div class="stat-lbl">Block <code>OAI-SearchBot</code> (8/90) — less than half of <code>GPTBot</code></div></div>
+      <div class="stat"><div class="stat-num">15.7 KB</div><div class="stat-lbl">Median <code>/llms.txt</code> size (range: 1.7 KB to 1.02 MB)</div></div>
+    </section>
+
+    <div class="controls">
+      <input id="q" type="search" placeholder="Filter by domain (e.g. stripe, nytimes, figma, openai)..." aria-label="Filter domains" />
+      <select id="cat" aria-label="Filter by category">
+        <option value="">All Categories (100)</option>
+        <option value="Developer & Cloud">Developer &amp; Cloud (25)</option>
+        <option value="B2B SaaS & Productivity">B2B SaaS &amp; Productivity (20)</option>
+        <option value="AI & LLM Platforms">AI &amp; LLM Platforms (15)</option>
+        <option value="SEO & Marketing">SEO &amp; Marketing (15)</option>
+        <option value="News & Reference">News &amp; Reference (25)</option>
+      </select>
+      <select id="llms" aria-label="Filter by llms.txt">
+        <option value="">All /llms.txt statuses</option>
+        <option value="yes">Has valid /llms.txt (50)</option>
+        <option value="no">No valid /llms.txt (50)</option>
+      </select>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Domain</th>
+            <th>Category</th>
+            <th>/llms.txt</th>
+            <th>Size</th>
+            <th>GPTBot</th>
+            <th>OAI-SearchBot</th>
+            <th>ClaudeBot</th>
+            <th>PerplexityBot</th>
+            <th>Bytespider</th>
+          </tr>
+        </thead>
+        <tbody id="rows">
+          <tr><td colspan="9" style="color:var(--muted)">Loading 100-domain dataset...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>
+      <p>
+        Maintained by <a href="https://www.nitroserp.com/about#founder">Faizan Ali</a> · Published by <a href="https://www.nitroserp.com/">NitroSERP</a>.
+        Related free browser utilities:
+        <a href="https://www.nitroserp.com/tools/llms-txt-generator">llms.txt Generator</a> ·
+        <a href="https://www.nitroserp.com/tools/robots-txt-generator">AI Robots.txt Generator</a> ·
+        <a href="https://www.nitroserp.com/tools/serp-preview">Google SERP Pixel Simulator</a> ·
+        <a href="https://www.nitroserp.com/tools/schema-markup-generator">JSON-LD Schema Generator</a> ·
+        <a href="https://www.nitroserp.com/blog/oai-searchbot-vs-gptbot-robots-txt">OAI-SearchBot vs. GPTBot Guide</a>.
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    const badge = (s) => {
+      if (!s) return '<span class="pill dim">n/a</span>';
+      if (s === 'blocked' || s === 'blocked_via_wildcard') return '<span class="pill blk">' + (s === 'blocked' ? 'Blocked' : 'Blocked (*)') + '</span>';
+      if (s === 'partial') return '<span class="pill part">Partial</span>';
+      if (s === 'allowed' || s === 'default_allowed') return '<span class="pill ok">' + (s === 'allowed' ? 'Allowed' : 'Open') + '</span>';
+      return '<span class="pill dim">WAF/404</span>';
+    };
+    const fmtBytes = (b) => !b ? '—' : b >= 1024 * 1024 ? (b / (1024 * 1024)).toFixed(2) + ' MB' : (b / 1024).toFixed(1) + ' KB';
+
+    fetch('ai-crawler-study-2026-12.json')
+      .then((r) => r.json())
+      .then((data) => {
+        const tbody = document.getElementById('rows');
+        const qEl = document.getElementById('q');
+        const catEl = document.getElementById('cat');
+        const llmsEl = document.getElementById('llms');
+        const render = () => {
+          const q = qEl.value.trim().toLowerCase();
+          const cat = catEl.value;
+          const llms = llmsEl.value;
+          const filtered = data.domains.filter((d) => {
+            if (q && !d.domain.toLowerCase().includes(q)) return false;
+            if (cat && d.category !== cat) return false;
+            if (llms === 'yes' && !d.llmsTxt) return false;
+            if (llms === 'no' && d.llmsTxt) return false;
+            return true;
+          });
+          tbody.innerHTML = filtered.map((d) => `
+            <tr>
+              <td><strong>${d.domain}</strong></td>
+              <td style="color:var(--muted)">${d.category}</td>
+              <td>${d.llmsTxt ? '<span class="pill ok">Yes' + (d.llmsFullTxt ? ' + full' : '') + '</span>' : '<span class="pill dim">No</span>'}</td>
+              <td style="color:var(--muted)">${fmtBytes(d.llmsTxtBytes)}</td>
+              <td>${badge(d.bots.GPTBot.status)}</td>
+              <td>${badge(d.bots['OAI-SearchBot'].status)}</td>
+              <td>${badge(d.bots.ClaudeBot.status)}</td>
+              <td>${badge(d.bots.PerplexityBot.status)}</td>
+              <td>${badge(d.bots.Bytespider.status)}</td>
+            </tr>
+          `).join('') || '<tr><td colspan="9" style="color:var(--muted)">No domains match your filter.</td></tr>';
+        };
+        qEl.addEventListener('input', render);
+        catEl.addEventListener('change', render);
+        llmsEl.addEventListener('change', render);
+        render();
+      });
+  </script>
+</body>
+</html>
