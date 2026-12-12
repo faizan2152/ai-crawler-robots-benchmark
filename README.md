@@ -32,9 +32,9 @@ Open-source empirical benchmark auditing live **`/robots.txt`** rules across **1
 
 ## Files in This Repository
 
-- [`data/ai-crawler-study-2026-12.csv`](data/ai-crawler-study-2026-12.csv) — Clean 100-row × 20-column CSV ready for Excel, Pandas, DuckDB, or SQL.
-- [`data/ai-crawler-study-2026-12.json`](data/ai-crawler-study-2026-12.json) — Complete structured JSON with summary statistics and per-crawler status flags.
-- [`audit.mjs`](audit.mjs) — Zero-dependency Node.js 20+ script to re-run the live HTTP audit yourself:
+- [`data/ai-crawler-study-2026-12.csv`](data/ai-crawler-study-2026-12.csv): Clean 100-row × 20-column CSV ready for Excel, Pandas, DuckDB, or SQL.
+- [`data/ai-crawler-study-2026-12.json`](data/ai-crawler-study-2026-12.json): Complete structured JSON with summary statistics and per-crawler status flags.
+- [`audit.mjs`](audit.mjs): Zero-dependency Node.js 20+ script to re-run the live HTTP audit yourself:
 
 ```bash
 node audit.mjs
@@ -44,15 +44,15 @@ node audit.mjs
 
 ## Companion Free Tools (No Signup)
 
-- [ChatGPT & AI Visibility Checker](https://www.nitroserp.com/tools/chatgpt-visibility-checker) — Audit any live domain's `OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `/llms.txt`, and JSON-LD entities.
-- [Free `/llms.txt` Generator](https://www.nitroserp.com/tools/llms-txt-generator) — Generate a concise, spec-compliant Markdown roadmap for AI assistants.
-- [AI-Aware `robots.txt` Generator](https://www.nitroserp.com/tools/robots-txt-generator) — Block AI model training while keeping search citations open.
+- [ChatGPT & AI Visibility Checker](https://www.nitroserp.com/tools/chatgpt-visibility-checker): Audit any live domain's `OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `/llms.txt`, and JSON-LD entities.
+- [Free `/llms.txt` Generator](https://www.nitroserp.com/tools/llms-txt-generator): Generate a concise, spec-compliant Markdown roadmap for AI assistants.
+- [AI-Aware `robots.txt` Generator](https://www.nitroserp.com/tools/robots-txt-generator): Block AI model training while keeping search citations open.
 
 ## Citation & License
 
 - **Dataset (`data/*`):** Licensed under **CC-BY-4.0**. If you cite this benchmark in an article, newsletter, or paper, please link to:
   `https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026`
-- **Audit Script (`audit.mjs`):** MIT License — maintained by [Faizan Ali](https://www.nitroserp.com/about#founder).
+- **Audit Script (`audit.mjs`):** MIT License: maintained by [Faizan Ali](https://www.nitroserp.com/about#founder).
 
 ## Companion Chrome Extension (Free)
 
