@@ -53,3 +53,7 @@ node audit.mjs
 - **Dataset (`data/*`):** Licensed under **CC-BY-4.0**. If you cite this benchmark in an article, newsletter, or paper, please link to:
   `https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026`
 - **Audit Script (`audit.mjs`):** MIT License — maintained by [Faizan Ali](https://www.nitroserp.com/about#founder).
+
+## Companion Chrome Extension (Free)
+
+Inspect any live page or \`localhost\` across Technical SEO, Schema.org JSON-LD, RFC 9309 AI crawler rules, and \`/llms.txt\` in 1 click: **[Install NitroSERP from the Chrome Web Store](https://chromewebstore.google.com/detail/nitroserp-%E2%80%94-technical-seo/komlmacjndhafjfjnfnmpkcdpfoodolc)**.
